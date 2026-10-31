@@ -1,0 +1,24 @@
+.button {
+    padding: 0.2em;
+    border-radius: 2px;
+    font: 1.2rem bold;
+}
+
+.button-primary {
+    background: var(--primary);
+    color: var(--primary-color-text);
+    &:hover {
+        background: brightness(80%)
+    }
+}
+
+.button-secondary {
+    outline: 2px solid var(--primary);
+    color: var(--primary);
+    transition: 20ms;
+    &:hover {
+        background: var(--primary);
+        color: var(--primary-color-text);
+    }
+}
+
