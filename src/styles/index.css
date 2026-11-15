@@ -1,0 +1,22 @@
+* {
+    --primary: rgb(54, 255, 128);
+    --primary-darker: rgb(40, 189, 95);
+    --primary-color-text: rgb(20,20,20)
+}
+
+:root {
+    background: rgb(220, 220, 237);
+    font-family: sans-serif;
+}
+
+h1 {
+    font-weight: bolder;
+}
+
+h2, h3 {
+    font-weight: bold;
+}
+
+h2, h3, h4, h5, h6, p {
+    color: rgb(34, 34, 34)
+}

@@ -1,18 +1,24 @@
 .button {
-    padding: 0.2em;
+    max-width: min-content;
+    padding: 0.2em 0.5em;
     border-radius: 2px;
     font: 1.2rem bold;
-}
-
-.button-primary {
-    background: var(--primary);
-    color: var(--primary-color-text);
+    border: 1px solid transparent;
     &:hover {
-        background: brightness(80%)
+        cursor: pointer;
     }
 }
 
-.button-secondary {
+.button_primary {
+    background: var(--primary);
+    color: var(--primary-color-text);
+    &:hover {
+        background: var(--primary-darker);
+        border-color: var(--primary-darker);
+    }
+}
+
+.button_secondary {
     outline: 2px solid var(--primary);
     color: var(--primary);
     transition: 20ms;
@@ -22,3 +28,12 @@
     }
 }
 
+:disabled {
+    border-color: var(--primary-darker);
+    background: transparent;
+    color: var(--primary-darker);
+    &:hover {
+        background: rgba(40, 189, 95, 0.2);
+        cursor: no-drop;
+    }
+}
