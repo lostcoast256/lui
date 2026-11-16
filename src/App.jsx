@@ -8,6 +8,9 @@ export default function App() {
   <h2>Coming from the brightest mind in Ravenholm</h2>
   <p>Insert Lorem Ipsum</p>
   <Counter /> <Button title="untitled" disabled/>
-  <InputArea id={null} placeholder={"placeholder text"} />
+  <div>
+  <InputArea id={"foo"} placeholder={"placeholder text"} />
+  <InputArea id={"foo"} placeholder={"placeholder text"} />
+  </div>
   </>)
 }
