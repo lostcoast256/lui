@@ -1,7 +1,11 @@
 * {
     --primary: rgb(54, 255, 128);
     --primary-darker: rgb(40, 189, 95);
-    --primary-color-text: rgb(20,20,20)
+    --primary-color-text: rgb(20,20,20);
+    --error: rgb(189, 40, 40);
+    --warning: rgb(255, 215, 83);
+    --info: rgb(190,190,190);
+    --border-radius: 2px;
 }
 
 :root {

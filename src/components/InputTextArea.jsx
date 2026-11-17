@@ -1,5 +1,5 @@
 import clsx from "clsx";
-import styles from '../styles/inputarea.module.css'
+import styles from '../styles/inputtextarea.module.css'
 
 export default function InputArea({id, placeholder, name = id, state="idle", required = false,}){
     const className = clsx(

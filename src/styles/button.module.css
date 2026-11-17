@@ -3,7 +3,7 @@
 .button {
     max-width: min-content;
     padding: 0.2em 0.5em;
-    border-radius: 2px;
+    border-radius: var(--border-radius);
     font: 1.2rem bold;
     border-width: 1px;
     border-style: solid;

@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import styles from "../styles/button.module.css"
 
-export default function Button({title, disabled, handleClick}){
+export default function Button({title, onClick, disabled=false}){
     
 
     const className = clsx(
@@ -10,6 +10,6 @@ export default function Button({title, disabled, handleClick}){
     )
 
     return (<>
-        <button className={className} disabled={disabled} onClick={handleClick}>{title}</button>
+        <button className={className} onClick={onClick} disabled={disabled}>{title}</button>
     </>)
 }
