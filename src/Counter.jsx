@@ -5,6 +5,6 @@ export default function Counter() {
     const [count, setCount] = useState(0);
 
     return (<>
-    <Button title={count} onClick={() => setCount((prev) => prev + 1) }/>
+    <Button title={count} variant="primary" onClick={() => setCount((prev) => prev + 1) }/>
     </>);
 }

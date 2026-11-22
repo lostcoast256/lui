@@ -25,6 +25,5 @@ dist-ssr
 
 # Custom
 public/*
-eslint.config.js
-vite.config.js
+src/*.*
 package-lock.json
