@@ -1,16 +1,18 @@
-* {
-    --primary: rgb(54, 255, 128);
-    --primary-darker: rgb(40, 189, 95);
-    --primary-color-text: rgb(20,20,20);
-    --error: rgb(189, 40, 40);
-    --warning: rgb(255, 215, 83);
-    --info: rgb(190,190,190);
-    --border-radius: 2px;
+@import url('./colors.css');
+@import url('./dark.css');
+
+*{
+    --border-radius-s: 2px;
+    --border-radius-m: 5px;
 }
 
 :root {
-    background: rgb(220, 237, 237);
+    background: rgb(var(--light-background));
     font-family: sans-serif;
+}
+
+h1, h2, h3 {
+    color: rgb(var(--foreground));
 }
 
 h1 {
@@ -22,5 +24,5 @@ h2, h3 {
 }
 
 h2, h3, h4, h5, h6, p {
-    color: rgb(34, 34, 34)
+    color: rgb(var(--light-foreground));
 }

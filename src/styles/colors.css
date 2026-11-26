@@ -1,0 +1,30 @@
+* {
+    --light-foreground: 24 24 32;
+    --light-foreground-secondary: 38 38 42;
+    --light-background: 246 246 255;
+    
+    --dark-foreground: var(--light-background);
+    --dark-foreground-secondary: 198 198 208;
+    --dark-background: var(--light-foreground);
+
+    --primary-l-rgb: 0 211 78;
+    --primary-m-rgb: 54 255 128;
+    --primary-d-rgb: 113 255 165;
+
+    --primary: rgb(var(--primary-m-rgb));
+    --primary-darker: rgb(var(--primary-l-rgb));
+    --primary-color-text: rgb(var(--foreground));
+
+    --error-l-rgb: 232 136 149;
+    --error-m-rgb: 211 40 64;
+    
+    --error: rgb(var(--error-m-rgb));
+    --error-30: rgb(var(--error-m-rgb) / 30%);
+
+    --warning-l-rgb: 255 222 111;
+    --warning-m-rgb: 255 199 13;
+
+    --warning: rgb(var(--warning-m-rgb));
+    --warning-30: rgb(var(--warning-m-rgb) / 30%);
+    --warning-50: rgb(var(--warning-m-rgb) / 50%);
+}

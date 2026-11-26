@@ -1,4 +1,4 @@
-@import url('./index.css');
+@import url('./colors.css');
 
 input[type="text"] {
     padding: 0.8em 0.5rem;
@@ -13,9 +13,10 @@ input[type="text"] {
     }
 }
 
-.input-idle {
+/*
+.input_idle {
     border-color: var();
-}
+}*/
 
 .input_error {
     border-color: red;

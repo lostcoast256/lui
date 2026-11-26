@@ -1,14 +1,31 @@
-@import url('./index.css');
+@import url('./colors.css');
 
 .banner {
     border-width: 1px;
     border-style: solid;
+    margin: 0.25rem 0;
     padding: 0.5rem 0.75rem;
     display: flex;
     justify-content: space-between;
-    border-radius: var(--border-radius)
+    border-radius: var(--border-radius-m);
 }
 
 .banner_warning {
     border-color: var(--warning);
+    background-color: var(--warning-30)
+}
+
+.banner_error {
+    border-color: var(--error);
+    background-color: var(--error-30);
+}
+
+
+@media (prefers-color-scheme: dark) {
+    .banner_error {
+        color: rgb(var(--error-l-rgb));
+    }
+    .banner_warning {
+        color: rgb(var(--warning-l-rgb))
+    }
 }

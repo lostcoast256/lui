@@ -1,0 +1,15 @@
+@import url('./colors.css');
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        background: rgb(var(--light-foreground)) !important;
+    }
+
+    h1, h2 {
+        color: rgb(var(--dark-foreground)) !important;
+    }
+
+    h3, h4, h5, h6, p {
+        color: rgb(var(--dark-foreground-secondary)) !important;
+    }
+}
