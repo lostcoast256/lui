@@ -5,16 +5,22 @@ import AlertBanner from "./components/AlertBanner"
 
 export default function App() {
   return (<>
-  <h1>LUI: a barebones UI-kit</h1>
-  <AlertBanner variant="warning" onClick={() => console.log("Banner is \"closed\"")}>Work in progress, as usual</AlertBanner>
+  <AlertBanner icon="warning" variant="warning" onClick={() => console.log("Banner is \"closed\"")}>Work in progress, as usual</AlertBanner>
   <AlertBanner variant="error">ERROR: This is unusable.</AlertBanner>
+  
+  <h1>LUI: a barebones UI-kit</h1>
   <h2>Coming from the brightest mind in Ravenholm</h2>
   <p>Insert Lorem Ipsum</p>
-  <Button title="untitled" disabled/>
+  <div>
+    <Button title="Primary button"/>
+    <Button title="Disabled button" disabled/>
+    <Button type="outline" title="Outline button"/>
+    <Button type="outline" title="Disabled outline button" disabled/>
+  </div>
   <Counter />
   <div>
-  <InputArea id={"foo"} placeholder={"placeholder text"} />
-  <InputArea id={"foo"} placeholder={"placeholder text"} />
+    <InputArea id="foo" placeholder={"placeholder text"} />
+    <InputArea id="bar" state="error" placeholder={"Your password wasn't secure!"} />
   </div>
   </>)
 }

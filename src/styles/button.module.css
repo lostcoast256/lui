@@ -3,8 +3,14 @@
 .button {
     max-width: max-content;
     padding: 0.2em 0.5em;
-    border-radius: var(--border-radius-s);
-    font: 1.2rem bold;
+    margin-inline: 0 0.2rem;
+    margin-block: 0.2rem;
+
+    font-family: sans-serif;
+    font-size: 1.05rem;
+    font-weight: medium;
+
+    border-radius: var(--border-radius-m);
     border-width: 1px;
     border-style: solid;
     &:hover {
@@ -20,14 +26,29 @@
         background: var(--primary-darker);
         border-color: var(--primary-darker);
     }
-}
-
-:disabled {
-    border-color: var(--primary-darker);
-    background: transparent;
-    color: var(--primary-darker);
-    &:hover {
-        background: rgba(40, 189, 95, 0.2);
-        cursor: no-drop;
+    &:disabled {
+    border-color: rgb(var(--primary-m-rgb));
+    background: rgb(var(--primary-l-rgb));
+    color: rgb(var(--light-foreground-secondary));
     }
 }
+
+.button_outline {
+    border-color: rgb(var(--dark-foreground-secondary));
+    color: rgb(var(--dark-foreground-secondary));
+    background: none;
+    &:hover {
+        background-color: rgb(var(--dark-foreground-secondary));
+        color: rgb(var(--light-foreground));
+    }
+    &:disabled {
+        background: none;
+        &:hover {
+            color: rgb(var(--dark-foreground-secondary))
+        }
+    }
+}
+
+:disabled:hover {
+        cursor: no-drop;
+    }

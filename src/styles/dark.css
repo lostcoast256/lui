@@ -12,4 +12,11 @@
     h3, h4, h5, h6, p {
         color: rgb(var(--dark-foreground-secondary)) !important;
     }
+
+    input {
+        color: rgb(var(--dark-foreground));
+        background: rgb(var(--light-foreground-secondary)) !important;
+        &::placeholder {
+        color: rgb(var(--dark-foreground)) !important;
+        }}
 }

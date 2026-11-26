@@ -1,5 +1,17 @@
 @import url('./colors.css');
 
+.icon {
+    width: 16px; height: 16px;
+}
+
+.left-side {
+    &:has(img) {
+        .banner_content {
+        display: inline-block;
+        padding-inline: 0.5rem;}
+    }
+}
+
 .banner {
     border-width: 1px;
     border-style: solid;
@@ -7,7 +19,7 @@
     padding: 0.5rem 0.75rem;
     display: flex;
     justify-content: space-between;
-    border-radius: var(--border-radius-m);
+    border-radius: var(--border-radius-s);
 }
 
 .banner_warning {

@@ -1,23 +1,27 @@
 @import url('./colors.css');
 
+.input_error {
+    border-color: rgb(var(--error-l-rgb)) !important;
+    
+    &::placeholder {
+        color: rgb(var(--error-l-rgb)) !important;
+    }
+    
+    &:focus {
+        outline-color: var(--error-50) !important;
+    }
+}
+
 input[type="text"] {
     padding: 0.8em 0.5rem;
     border: 1px solid var(--primary-darker);
+    background: #fff;
     &::placeholder {
-        color: var(--primary-darker);
+        color: rgb(var(--light-foreground-secondary));
         opacity: 0.6;
     }
     &:focus {
         outline: 4px solid var(--primary);
         border-color: #fff
     }
-}
-
-/*
-.input_idle {
-    border-color: var();
-}*/
-
-.input_error {
-    border-color: red;
 }

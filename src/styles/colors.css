@@ -4,15 +4,15 @@
     --light-background: 246 246 255;
     
     --dark-foreground: var(--light-background);
-    --dark-foreground-secondary: 198 198 208;
+    --dark-foreground-secondary: 168 168 196;
     --dark-background: var(--light-foreground);
 
-    --primary-l-rgb: 0 211 78;
+    --primary-l-rgb: 113 255 165;
     --primary-m-rgb: 54 255 128;
-    --primary-d-rgb: 113 255 165;
+    --primary-d-rgb: 0 211 78;
 
     --primary: rgb(var(--primary-m-rgb));
-    --primary-darker: rgb(var(--primary-l-rgb));
+    --primary-darker: rgb(var(--primary-d-rgb));
     --primary-color-text: rgb(var(--foreground));
 
     --error-l-rgb: 232 136 149;
@@ -20,6 +20,8 @@
     
     --error: rgb(var(--error-m-rgb));
     --error-30: rgb(var(--error-m-rgb) / 30%);
+    --error-50: rgb(var(--error-m-rgb) / 50%);
+    --error-70: rgb(var(--error-m-rgb) / 70%);
 
     --warning-l-rgb: 255 222 111;
     --warning-m-rgb: 255 199 13;

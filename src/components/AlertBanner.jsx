@@ -10,8 +10,13 @@ export default function AlertBanner({variant, children, onClick = () => {}, icon
 
     return (<>
         <div className={className}>
-            {icon && <img src={'/icons/'+icon+'.svg'} />} {children}
-            <img src='/icons/close.svg' aria-label="Close" onClick={onClick}/>
+            <div className={styles['left-side']}>
+                {icon && <img className={styles['icon']} src={'/icons/'+icon+'.svg'} />}
+                <div className={styles['banner_content']}>
+                 {children}
+                </div>
+            </div>
+            <img className={styles['icon']} src='/icons/cross.svg' aria-label="Close" onClick={onClick}/>
         </div>
     </>)
 }
