@@ -2,6 +2,7 @@ import Counter from "./Counter"
 import Button from "./components/Button"
 import InputArea from "./components/InputTextArea"
 import AlertBanner from "./components/AlertBanner"
+import DialoguesSample from "./DialoguesSample"
 
 export default function App() {
   return (<>
@@ -21,6 +22,10 @@ export default function App() {
   <div>
     <InputArea id="foo" placeholder={"placeholder text"} />
     <InputArea id="bar" state="error" placeholder={"Your password wasn't secure!"} />
+  </div>
+  <div>
+    <h2>Modal sample</h2>
+    <DialoguesSample/>
   </div>
   </>)
 }
