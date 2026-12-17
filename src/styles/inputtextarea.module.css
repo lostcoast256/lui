@@ -10,9 +10,17 @@
     &:focus {
         outline-color: var(--error-50) !important;
     }
+    transition: 0.2s ease-in-out;
 }
 
-input[type="text"] {
+.input-label {
+    display: block;
+    font-weight: bold;
+    margin-block: 0.75rem 0.5rem;
+}
+
+.input-text {
+    display: block;
     padding: 0.8em 0.5rem;
     border: 1px solid var(--primary-darker);
     background: #fff;

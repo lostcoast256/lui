@@ -1,5 +1,6 @@
 @import url('./colors.css');
 @import url('./dark.css');
+@import url('./modal.css');
 
 *{
     --border-radius-s: 2px;
@@ -23,6 +24,10 @@ h2, h3 {
     font-weight: bold;
 }
 
-h2, h3, h4, h5, h6, p {
+h2, h3, h4, h5, h6, p, label {
     color: rgb(var(--light-foreground));
+}
+
+.form-input {
+    margin-block: 0.5em;
 }

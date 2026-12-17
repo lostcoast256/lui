@@ -9,7 +9,7 @@
         color: rgb(var(--dark-foreground)) !important;
     }
 
-    h3, h4, h5, h6, p {
+    h3, h4, h5, h6, p, label {
         color: rgb(var(--dark-foreground-secondary)) !important;
     }
 
